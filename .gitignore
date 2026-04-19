@@ -1,0 +1,6 @@
+main.py
+test_auth.py
+uv.lock
+.env
+.idea
+.venv
